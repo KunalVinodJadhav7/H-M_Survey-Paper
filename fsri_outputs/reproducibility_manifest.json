@@ -1,0 +1,325 @@
+{
+  "created_utc": "2026-12-01T13:35:47.745713+00:00",
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "processor": "x86_64",
+  "cpu_count": 4,
+  "visible_cuda_devices": "",
+  "ram_gb": 31.35,
+  "numpy": "2.1.3",
+  "pandas": "2.3.3",
+  "scipy": "1.16.3",
+  "scikit_learn": "1.6.1",
+  "mode": "FULL",
+  "config": {
+    "mode": "FULL",
+    "seed": 20261201,
+    "outer_splits": 3,
+    "outer_repeats": 2,
+    "n_bootstraps": 3,
+    "lasso_grid": [
+      0.03,
+      0.15,
+      0.75
+    ],
+    "fsri_weights": {
+      "F": 0.25,
+      "J": 0.25,
+      "R": 0.25,
+      "P": 0.25
+    },
+    "max_samples_default": 12000,
+    "rfe_step": 0.5,
+    "rfe_max_iter": 6000,
+    "rfe_tol": 0.005
+  },
+  "config_hash": "2a3154c29ccf",
+  "time_budget_hours": 6.0,
+  "safety_reserve_minutes": 20,
+  "loaded_real_dataset_count": 21,
+  "expected_real_dataset_count": 21,
+  "synthetic_configuration_count": 9,
+  "completed_fold_rows": 534,
+  "watchdog_stopped": false,
+  "stop_reason": "all requested folds completed",
+  "preflight": {
+    "preflight": "PASS",
+    "metric_tests": 4,
+    "gas_sparse_row_test": "PASS",
+    "synthetic_configuration_count": 9
+  },
+  "dataset_load_errors": [],
+  "dataset_rows_and_features": {
+    "GasSensorArrayDrift": {
+      "shape": [
+        13910,
+        128
+      ],
+      "classes": 6,
+      "missing_cells": 0,
+      "has_groups": true
+    },
+    "APSFailure_Scania": {
+      "shape": [
+        60000,
+        170
+      ],
+      "classes": 2,
+      "missing_cells": 850015,
+      "has_groups": false
+    },
+    "SensorlessDriveDiagnosis": {
+      "shape": [
+        58509,
+        48
+      ],
+      "classes": 11,
+      "missing_cells": 0,
+      "has_groups": false
+    },
+    "SECOM": {
+      "shape": [
+        1567,
+        590
+      ],
+      "classes": 2,
+      "missing_cells": 41951,
+      "has_groups": false
+    },
+    "OccupancyDetection": {
+      "shape": [
+        20560,
+        5
+      ],
+      "classes": 2,
+      "missing_cells": 0,
+      "has_groups": true
+    },
+    "ParkinsonsVoice": {
+      "shape": [
+        195,
+        22
+      ],
+      "classes": 2,
+      "missing_cells": 0,
+      "has_groups": true
+    },
+    "ChronicKidneyDisease": {
+      "shape": [
+        400,
+        24
+      ],
+      "classes": 3,
+      "missing_cells": 1012,
+      "has_groups": false
+    },
+    "DiabeticRetinopathyDebrecen": {
+      "shape": [
+        1151,
+        19
+      ],
+      "classes": 2,
+      "missing_cells": 0,
+      "has_groups": false
+    },
+    "Hepatitis": {
+      "shape": [
+        155,
+        19
+      ],
+      "classes": 2,
+      "missing_cells": 167,
+      "has_groups": false
+    },
+    "HeartDisease_Cleveland": {
+      "shape": [
+        303,
+        13
+      ],
+      "classes": 2,
+      "missing_cells": 6,
+      "has_groups": false
+    },
+    "MammographicMass": {
+      "shape": [
+        961,
+        4
+      ],
+      "classes": 2,
+      "missing_cells": 160,
+      "has_groups": false
+    },
+    "StatlogGermanCredit": {
+      "shape": [
+        1000,
+        20
+      ],
+      "classes": 2,
+      "missing_cells": 0,
+      "has_groups": false
+    },
+    "DefaultCreditCardClients": {
+      "shape": [
+        30000,
+        23
+      ],
+      "classes": 2,
+      "missing_cells": 0,
+      "has_groups": false
+    },
+    "BankMarketing": {
+      "shape": [
+        45211,
+        15
+      ],
+      "classes": 2,
+      "missing_cells": 52124,
+      "has_groups": false
+    },
+    "OnlineShoppersIntention": {
+      "shape": [
+        12330,
+        17
+      ],
+      "classes": 2,
+      "missing_cells": 0,
+      "has_groups": false
+    },
+    "AdultIncome": {
+      "shape": [
+        48842,
+        14
+      ],
+      "classes": 4,
+      "missing_cells": 6465,
+      "has_groups": false
+    },
+    "HTRU2": {
+      "shape": [
+        17898,
+        8
+      ],
+      "classes": 2,
+      "missing_cells": 0,
+      "has_groups": false
+    },
+    "Ionosphere": {
+      "shape": [
+        351,
+        34
+      ],
+      "classes": 2,
+      "missing_cells": 0,
+      "has_groups": false
+    },
+    "QSARBiodegradation": {
+      "shape": [
+        1055,
+        41
+      ],
+      "classes": 2,
+      "missing_cells": 0,
+      "has_groups": false
+    },
+    "DryBean": {
+      "shape": [
+        13611,
+        16
+      ],
+      "classes": 7,
+      "missing_cells": 0,
+      "has_groups": false
+    },
+    "Rice_CammeoOsmancik": {
+      "shape": [
+        3810,
+        7
+      ],
+      "classes": 2,
+      "missing_cells": 0,
+      "has_groups": false
+    },
+    "Synthetic_rho0.10_noise0.00": {
+      "shape": [
+        1200,
+        20
+      ],
+      "classes": 2,
+      "missing_cells": 0,
+      "has_groups": false
+    },
+    "Synthetic_rho0.10_noise0.10": {
+      "shape": [
+        1200,
+        20
+      ],
+      "classes": 2,
+      "missing_cells": 0,
+      "has_groups": false
+    },
+    "Synthetic_rho0.10_noise0.20": {
+      "shape": [
+        1200,
+        20
+      ],
+      "classes": 2,
+      "missing_cells": 0,
+      "has_groups": false
+    },
+    "Synthetic_rho0.50_noise0.00": {
+      "shape": [
+        1200,
+        20
+      ],
+      "classes": 2,
+      "missing_cells": 0,
+      "has_groups": false
+    },
+    "Synthetic_rho0.50_noise0.10": {
+      "shape": [
+        1200,
+        20
+      ],
+      "classes": 2,
+      "missing_cells": 0,
+      "has_groups": false
+    },
+    "Synthetic_rho0.50_noise0.20": {
+      "shape": [
+        1200,
+        20
+      ],
+      "classes": 2,
+      "missing_cells": 0,
+      "has_groups": false
+    },
+    "Synthetic_rho0.90_noise0.00": {
+      "shape": [
+        1200,
+        20
+      ],
+      "classes": 2,
+      "missing_cells": 0,
+      "has_groups": false
+    },
+    "Synthetic_rho0.90_noise0.10": {
+      "shape": [
+        1200,
+        20
+      ],
+      "classes": 2,
+      "missing_cells": 0,
+      "has_groups": false
+    },
+    "Synthetic_rho0.90_noise0.20": {
+      "shape": [
+        1200,
+        20
+      ],
+      "classes": 2,
+      "missing_cells": 0,
+      "has_groups": false
+    }
+  },
+  "result_files_are_execution_outputs_not_precomputed_findings": true
+}

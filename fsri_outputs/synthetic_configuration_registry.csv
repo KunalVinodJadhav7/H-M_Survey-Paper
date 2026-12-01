@@ -1,0 +1,10 @@
+dataset,rho,label_flip,seed,n_samples,n_features,informative_clusters,noise_clusters
+Synthetic_rho0.10_noise0.00,0.1,0.0,20271201,1200,20,cluster1|cluster2,cluster3|cluster4
+Synthetic_rho0.10_noise0.10,0.1,0.1,20271301,1200,20,cluster1|cluster2,cluster3|cluster4
+Synthetic_rho0.10_noise0.20,0.1,0.2,20271401,1200,20,cluster1|cluster2,cluster3|cluster4
+Synthetic_rho0.50_noise0.00,0.5,0.0,20311201,1200,20,cluster1|cluster2,cluster3|cluster4
+Synthetic_rho0.50_noise0.10,0.5,0.1,20311301,1200,20,cluster1|cluster2,cluster3|cluster4
+Synthetic_rho0.50_noise0.20,0.5,0.2,20311401,1200,20,cluster1|cluster2,cluster3|cluster4
+Synthetic_rho0.90_noise0.00,0.9,0.0,20351201,1200,20,cluster1|cluster2,cluster3|cluster4
+Synthetic_rho0.90_noise0.10,0.9,0.1,20351301,1200,20,cluster1|cluster2,cluster3|cluster4
+Synthetic_rho0.90_noise0.20,0.9,0.2,20351401,1200,20,cluster1|cluster2,cluster3|cluster4

@@ -1,0 +1,8 @@
+{
+  "status": "FULL_BENCHMARK_COMPLETED",
+  "real_datasets_loaded": "21/21",
+  "synthetic_configurations_generated": "9/9",
+  "full_30_case_benchmark_completed": true,
+  "results": "Populate from summary_results.csv only after the corresponding full-mode run completes.",
+  "runtime_claim": "No six-hour guarantee; report measured runtime_profile.csv and experiment_status.json."
+}
